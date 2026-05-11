@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "339155016794",
+    "project_id": "daily-focus-log-app",
+    "storage_bucket": "daily-focus-log-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339155016794:android:23490cc9bcf70853834c63",
+        "android_client_info": {
+          "package_name": "com.example.bisagunsa_dawg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBK-9_-fvjrb_wj5x-34yfsmquo_G_BcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339155016794:android:4a29f3c96c8e1fea834c63",
+        "android_client_info": {
+          "package_name": "com.example.daily_log_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBK-9_-fvjrb_wj5x-34yfsmquo_G_BcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

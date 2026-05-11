@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Hayian\\\\Downloads\\\\flutter_app-main\\\\flutter_app-main\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "PowerShell(head -100)",
+      "Bash(flutter pub *)",
+      "Bash(flutter build *)",
+      "Bash(findstr /rn \"AppColors\\\\.\\\\\\(surface\\\\|surfaceElevated\\\\|border\\\\|textPrimary\\\\|background\\\\\\)\" lib\\\\screens\\\\*.dart lib\\\\screens\\\\*\\\\*.dart lib\\\\widgets\\\\*.dart lib\\\\widgets\\\\*\\\\*.dart)"
+    ]
+  }
+}
